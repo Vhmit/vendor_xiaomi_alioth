@@ -334,8 +334,10 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libVkLayer_q3dtools \
     libadreno_utils \
+    libadsp_default_listener \
     libadsprpc \
     libc2d30_bltlib \
+    libcdsp_default_listener \
     libcdsprpc \
     libdiag \
     libfastcvdsp_stub \
@@ -598,7 +600,6 @@ PRODUCT_PACKAGES += \
     libSuperSensor \
     libSuperSensorCPU \
     lib_sr_models \
-    libadsp_default_listener \
     libalAILDC \
     libalCFR \
     libalLDC \
@@ -642,7 +643,6 @@ PRODUCT_PACKAGES += \
     libcamxtintlessalgo \
     libcdfw \
     libcdfw_remote_api \
-    libcdsp_default_listener \
     libcdsprpc_system \
     libchilog \
     libcne \
